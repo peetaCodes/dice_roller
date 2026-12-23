@@ -31,9 +31,9 @@ classifiers = [
 dice-roller = "dice_roll.main:main"
 
 [project.urls]
-Repository = "https://github.com/peetaCodes/UniversalDice.git"
-Documentation = "https://UniversalDice.readthedocs.io/en/latest/"
-Issues = "https://github.com/peetaCodes/UniversalDice/issues"
+Repository = "https://github.com/peetaCodes/dice_roller.git"
+Documentation = "https://dice_roller.readthedocs.io/en/latest/"
+Issues = "https://github.com/peetaCodes/dice_roller/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
