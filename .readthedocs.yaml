@@ -7,7 +7,7 @@ build
 
 python
   install
-    - requirements docsrequirements.txt
+    - requirements docs/requirements.txt
 
 sphinx
   configuration docsconf.py
