@@ -177,4 +177,4 @@ For `roll()`, `mapping` may be a mapping dictionary, a JSON string, or a path to
 
 ## Documentation
 
-Read it on [readthedocs](https://dice_roller.readthedocs.io/en/latest/)
+Read it on [readthedocs](https://dice-roller.readthedocs.io/en/latest/)
