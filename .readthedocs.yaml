@@ -1,14 +1,20 @@
-version 2
+# Read the Docs configuration file
+# See https://docs.readthedocs.io/en/stable/config-file/v2.html for details
 
-build
-  os ubuntu-26.04
-  tools
-    python 3.14
+version: 2
 
-python
-  install
-    - requirements docs/requirements.txt
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.14"
 
-sphinx
-  configuration docsconf.py
-  builder html
+# Build documentation in the "docs/" directory with Sphinx
+sphinx:
+   configuration: docs/conf.py
+   builder: html
+
+
+python:
+   install:
+    - requirements: docs/requirements.txt
+        
