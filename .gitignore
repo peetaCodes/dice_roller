@@ -1,0 +1,30 @@
+# PyCharm garbage
+.idea
+
+# Python virtual environments
+.*winarm64
+.*winamd64
+.*linuxarm64
+.*linuxamd64
+.*macarm64
+
+uv.lock
+
+# logs
+*.log
+
+# testing scripts
+*test.*
+*.ignore
+
+# pip tests
+*.egg-info
+build
+
+# pyinstaller tests
+*.spec
+dist
+bin
+
+# docs builds
+docs/_build
